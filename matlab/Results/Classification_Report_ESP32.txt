@@ -1,0 +1,42 @@
+=========================================
+Classification Performance Report (ESP32)
+=========================================
+Input Files:
+  Ground Truth : GroundTruth.csv
+  Predictions  : OUTPUT_6_ESP32.csv
+-----------------------------------------
+Total Samples         : 500
+Correct Predictions   : 404
+Incorrect Predictions : 96
+-----------------------------------------
+Overall Accuracy      : 80.80 %
+Macro Precision       : 81.08 %
+Macro Recall          : 80.80 %
+Macro F1-score        : 80.43 %
+-----------------------------------------
+Per-Class Metrics:
+  Z1:
+    Precision : 80.73 %
+    Recall    : 88.00 %
+    F1-score  : 84.21 %
+  Z2:
+    Precision : 90.10 %
+    Recall    : 91.00 %
+    F1-score  : 90.55 %
+  Z3:
+    Precision : 63.33 %
+    Recall    : 76.00 %
+    F1-score  : 69.09 %
+  Z4:
+    Precision : 73.24 %
+    Recall    : 52.00 %
+    F1-score  : 60.82 %
+  Z5:
+    Precision : 97.98 %
+    Recall    : 97.00 %
+    F1-score  : 97.49 %
+-----------------------------------------
+Generated Date : 29-Jul-2026
+Generated Time : 12:23:27
+Execution Time : 35.8841 seconds
+=========================================

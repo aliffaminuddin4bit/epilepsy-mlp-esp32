@@ -1,0 +1,12 @@
+# Build output
+*.exe
+*.o
+build/
+
+# Files the MATLAB scripts regenerate
+matlab/Prediction_*
+matlab/Validation_*
+matlab/Results/*.png
+matlab/Results/Classification_Metrics_ESP32.csv
+matlab/Results/Confusion_Matrix_ESP32.csv
+matlab/Results/GroundTruth_vs_ESP32Prediction.csv

@@ -1,0 +1,12 @@
+5-fold cross-validation x 10 repeats (50 runs), 8-25-5 MLP, base MATLAB
+Training accuracy : 75.28% +/- 7.11
+Held-out accuracy : 72.84% +/- 6.93
+Seizure (Z5) sens : 95.00% +/- 5.89
+Seizure (Z5) spec : 98.90% +/- 1.23
+Held-out recall Z1..Z5: 83.2% 82.2% 58.6% 45.2% 95.0% 
+Pooled held-out confusion matrix (rows = truth Z1..Z5, cols = prediction):
+[832 87 67 14 0]
+[155 822 11 12 0]
+[90 5 586 303 16]
+[101 9 410 452 28]
+[0 15 16 19 950]
