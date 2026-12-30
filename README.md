@@ -4,6 +4,8 @@ A small neural network that sorts EEG recordings into five classes, including se
 
 This was my final year project for the Bachelor of Electronics Engineering Technology (Industrial Electronics) at Universiti Teknikal Malaysia Melaka (UTeM), 2026.
 
+**[Open the live dashboard](https://aliffaminuddin4bit.github.io/epilepsy-mlp-esp32/dashboard/)**
+
 ![Results page of the dashboard, with the confusion matrix and accuracy scores](docs/images/dashboard_results.png)
 
 ## Results
@@ -58,7 +60,7 @@ An earlier version of the firmware reset in a loop as soon as it opened the SD c
 
 ### Dashboard
 
-Open [`dashboard/index.html`](dashboard/index.html) in a browser. The trained network runs in the page, so you can pick a recorded segment and see the prediction without any hardware. It loads Chart.js and fonts from the internet.
+Open the [live version](https://aliffaminuddin4bit.github.io/epilepsy-mlp-esp32/dashboard/), or [`dashboard/index.html`](dashboard/index.html) from a copy of this repo. The trained network runs in the page, so you can pick a recorded segment and see the prediction without any hardware. It loads Chart.js and fonts from the internet.
 
 To connect a real board, serve the page locally and open it in desktop Chrome or Edge:
 
